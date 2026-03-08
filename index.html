@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="description" content="قروض مالية مصغرة سريعة لفائدة أصحاب الدخل الثابت - الجزائر" />
+  <title>قروض مالية مصغرة سريعة | 0542268666</title>
+
+  <!-- ===== GOOGLE FONTS – Arabic-friendly ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+
+  <!-- ===== FACEBOOK PIXEL ===== -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1270339980577452');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1270339980577452&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- ===== END FACEBOOK PIXEL ===== -->
+
+  <style>
+    /* =========================================================
+       CSS VARIABLES & RESET
+    ========================================================= */
+    :root {
+      --blue-dark:   #0a2463;
+      --blue-mid:    #1565c0;
+      --blue-bright: #1e88e5;
+      --blue-light:  #e3f2fd;
+      --blue-pale:   #f0f8ff;
+      --gold:        #ffc107;
+      --gold-dark:   #ff8f00;
+      --white:       #ffffff;
+      --text-dark:   #0d1b2a;
+      --text-mid:    #2c3e50;
+      --text-soft:   #546e7a;
+      --border:      #bbdefb;
+      --radius:      14px;
+      --shadow:      0 4px 24px rgba(21,101,192,.18);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: var(--blue-pale);
+      color: var(--text-dark);
+      direction: rtl;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* =========================================================
+       UTILITY
+    ========================================================= */
+    .container {
+      width: 100%;
+      max-width: 480px;       /* keeps it phone-width even on desktop */
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* =========================================================
+       HEADER / HERO
+    ========================================================= */
+    #header {
+      background: linear-gradient(160deg, var(--blue-dark) 0%, var(--blue-mid) 100%);
+      padding: 28px 16px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* decorative circles */
+    #header::before,
+    #header::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      opacity: .08;
+      background: #fff;
+    }
+    #header::before { width: 260px; height: 260px; top: -80px; right: -60px; }
+    #header::after  { width: 180px; height: 180px; bottom: -60px; left: -40px; }
+
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--blue-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 40px;
+      margin-bottom: 12px;
+      letter-spacing: .5px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50%       { transform: scale(1.04); }
+    }
+
+    .hero-title {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.35;
+      margin-bottom: 16px;
+      text-shadow: 0 2px 8px rgba(0,0,0,.25);
+    }
+
+    /* phone number CTA */
+    .phone-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--blue-dark);
+      font-size: 22px;
+      font-weight: 900;
+      padding: 12px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(255,193,7,.45);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .phone-wrap:active { transform: scale(.97); }
+    .phone-icon { font-size: 20px; }
+
+    /* =========================================================
+       OFFER SECTION
+    ========================================================= */
+    #offer {
+      padding: 24px 16px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--blue-mid);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--blue-light);
+    }
+
+    .offer-text {
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--text-mid);
+    }
+
+    /* highlight amount */
+    .highlight-amount {
+      display: block;
+      background: var(--blue-light);
+      border-right: 4px solid var(--blue-bright);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--blue-dark);
+      margin: 12px 0;
+    }
+
+    /* checkmark list */
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .check-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-mid);
+    }
+    .check-list li .icon { font-size: 17px; }
+
+    /* info tags */
+    .info-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tag {
+      background: var(--blue-light);
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 30px;
+      border: 1px solid var(--border);
+    }
+    .tag.gold { background: #fff8e1; color: var(--gold-dark); border-color: #ffe082; }
+
+    /* =========================================================
+       DOCUMENTS SECTION
+    ========================================================= */
+    .doc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .doc-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.5;
+    }
+    .doc-list li::before {
+      content: '📄';
+      flex-shrink: 0;
+      font-size: 16px;
+    }
+
+    /* =========================================================
+       FORM SECTION
+    ========================================================= */
+    #form-section {
+      padding: 0 16px 24px;
+    }
+
+    .form-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 22px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .form-header h2 {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--blue-dark);
+    }
+    .form-header p {
+      font-size: 13px;
+      color: var(--text-soft);
+      margin-top: 4px;
+    }
+
+    /* field groups */
+    .field-group {
+      margin-bottom: 14px;
+    }
+    .field-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-mid);
+      margin-bottom: 6px;
+    }
+    .field-group label span { color: #e53935; margin-right: 2px; }
+
+    .field-group input,
+    .field-group select {
+      width: 100%;
+      padding: 14px 16px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-dark);
+      background: var(--blue-pale);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      outline: none;
+      transition: border-color .2s, background .2s;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .field-group input:focus,
+    .field-group select:focus {
+      border-color: var(--blue-bright);
+      background: var(--white);
+    }
+    .field-group input::placeholder { color: #b0bec5; font-weight: 400; }
+
+    /* custom select arrow */
+    .select-wrap { position: relative; }
+    .select-wrap::after {
+      content: '▾';
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--blue-mid);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    /* submit button */
+    .btn-submit {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, var(--blue-mid), var(--blue-dark));
+      color: var(--white);
+      font-family: 'Cairo', sans-serif;
+      font-size: 18px;
+      font-weight: 900;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(21,101,192,.4);
+      transition: transform .2s, box-shadow .2s;
+      margin-top: 6px;
+      letter-spacing: .5px;
+    }
+    .btn-submit:active { transform: scale(.98); box-shadow: 0 2px 10px rgba(21,101,192,.3); }
+    .btn-submit:disabled { opacity: .7; cursor: not-allowed; }
+
+    /* =========================================================
+       SUCCESS / ERROR MESSAGES
+    ========================================================= */
+    #success-msg {
+      display: none;
+      background: #e8f5e9;
+      border: 2px solid #66bb6a;
+      border-radius: 12px;
+      padding: 20px 18px;
+      text-align: center;
+      margin-top: 14px;
+    }
+    #success-msg .success-icon { font-size: 36px; display: block; margin-bottom: 8px; }
+    #success-msg p {
+      font-size: 16px;
+      font-weight: 700;
+      color: #2e7d32;
+      line-height: 1.6;
+    }
+
+    #error-msg {
+      display: none;
+      background: #ffebee;
+      border: 2px solid #ef5350;
+      border-radius: 10px;
+      padding: 12px 16px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+      color: #c62828;
+      margin-top: 10px;
+    }
+
+    /* =========================================================
+       IMAGE PLACEHOLDER
+    ========================================================= */
+    #image-section {
+      padding: 0 16px 32px;
+      text-align: center;
+    }
+
+    /* The actual offer image – replace src="offer.jpg" with your image path */
+    #offer-image {
+      width: 100%;
+      max-width: 480px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: block;
+      margin: 0 auto;
+      /* If image hasn't been added yet the placeholder below shows */
+    }
+
+    /* Placeholder shown when image is missing */
+    .img-placeholder {
+      width: 100%;
+      min-height: 200px;
+      background: var(--blue-light);
+      border: 2px dashed var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: var(--blue-mid);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .img-placeholder span { font-size: 40px; }
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+    footer {
+      background: var(--blue-dark);
+      color: rgba(255,255,255,.55);
+      text-align: center;
+      padding: 18px 16px;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    /* =========================================================
+       RESPONSIVE – larger screens just centre the card
+    ========================================================= */
+    @media (min-width: 520px) {
+      body { background: #cfd8dc; }
+      .page-wrap {
+        max-width: 480px;
+        margin: 24px auto;
+        background: var(--blue-pale);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 8px 40px rgba(0,0,0,.18);
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     PAGE WRAPPER  (used only on wide screens)
+============================================================ -->
+<div class="page-wrap">
+
+  <!-- =========================================================
+       1. HEADER SECTION
+  ========================================================= -->
+  <header id="header">
+    <div class="badge">⚡ متاح الآن – الجزائر</div>
+    <h1 class="hero-title">قروض مالية مصغرة سريعة 🔥💵</h1>
+    <!-- Prominent phone number – tappable on mobile -->
+    <a href="tel:0542268666" class="phone-wrap">
+      <span class="phone-icon">📞</span>
+      0542268666
+    </a>
+  </header>
+
+  <!-- =========================================================
+       2. OFFER DESCRIPTION SECTION
+  ========================================================= -->
+  <section id="offer">
+    <div class="container">
+
+      <!-- Main offer card -->
+      <div class="card">
+        <p class="card-title">💰 تفاصيل العرض</p>
+        <p class="offer-text">
+          قروض مالية مصغرة سريعة لفائدة أصحاب الدخل الثابت عن طريق CCP
+        </p>
+        <span class="highlight-amount">💰 من 2 الى 30 مليون على حساب شهريتك</span>
+
+        <p class="offer-text" style="margin-bottom:12px;font-weight:700;">القطاعات المعنية:</p>
+        <ul class="check-list">
+          <li><span class="icon">✔️</span> السلك العسكري</li>
+          <li><span class="icon">✔️</span> الدرك الوطني</li>
+          <li><span class="icon">✔️</span> الوظيف العمومي</li>
+          <li><span class="icon">✔️</span> الحماية المدنية</li>
+          <li><span class="icon">✔️</span> منحة البطالة</li>
+        </ul>
+
+        <div class="info-tags">
+          <span class="tag">📍 الجزائر العاصمة</span>
+          <span class="tag gold">🎁 تسليم فوري</span>
+          <span class="tag gold">⭕ دون دفع مسبق</span>
+        </div>
+
+        <p class="offer-text" style="margin-top:14px;font-weight:700;color:var(--blue-dark);">
+          تدي دراهمك في نهارك 🤝
+        </p>
+      </div>
+
+      <!-- =====================================================
+           3. REQUIRED DOCUMENTS SECTION
+      ===================================================== -->
+      <div class="card">
+        <p class="card-title">🤝 الملف المطلوب</p>
+        <ul class="doc-list">
+          <li>3 شاك CCP</li>
+          <li>شهادة ميلاد</li>
+          <li>شهادة إقامة</li>
+          <li>بالنسبة للجيش: نسخة من بطاقة الضمان العسكري</li>
+        </ul>
+      </div>
+
+    </div><!-- /container -->
+  </section>
+
+  <!-- =========================================================
+       4. LEAD FORM SECTION
+  ========================================================= -->
+  <section id="form-section">
+    <div class="container">
+      <div class="form-card">
+
+        <div class="form-header">
+          <h2>📋 أرسل طلبك الآن</h2>
+          <p>سنتصل بك في أقرب وقت ممكن</p>
+        </div>
+
+        <!-- FORM – no action so we handle submit via JS -->
+        <form id="lead-form" novalidate>
+
+          <!-- الإسم -->
+          <div class="field-group">
+            <label for="name">الإسم الكامل <span>*</span></label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="أدخل إسمك الكامل"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <!-- رقم الهاتف -->
+          <div class="field-group">
+            <label for="phone">رقم الهاتف <span>*</span></label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="05XXXXXXXX"
+              autocomplete="tel"
+              inputmode="tel"
+              required
+            />
+          </div>
+
+          <!-- الولاية (all 58 wilayas) -->
+          <div class="field-group">
+            <label for="wilaya">الولاية <span>*</span></label>
+            <div class="select-wrap">
+              <select id="wilaya" name="wilaya" required>
+                <option value="" disabled selected>-- اختر الولاية --</option>
+                <option value="01 - أدرار">01 - أدرار</option>
+                <option value="02 - الشلف">02 - الشلف</option>
+                <option value="03 - الأغواط">03 - الأغواط</option>
+                <option value="04 - أم البواقي">04 - أم البواقي</option>
+                <option value="05 - باتنة">05 - باتنة</option>
+                <option value="06 - بجاية">06 - بجاية</option>
+                <option value="07 - بسكرة">07 - بسكرة</option>
+                <option value="08 - بشار">08 - بشار</option>
+                <option value="09 - البليدة">09 - البليدة</option>
+                <option value="10 - البويرة">10 - البويرة</option>
+                <option value="11 - تمنراست">11 - تمنراست</option>
+                <option value="12 - تبسة">12 - تبسة</option>
+                <option value="13 - تلمسان">13 - تلمسان</option>
+                <option value="14 - تيارت">14 - تيارت</option>
+                <option value="15 - تيزي وزو">15 - تيزي وزو</option>
+                <option value="16 - الجزائر">16 - الجزائر</option>
+                <option value="17 - الجلفة">17 - الجلفة</option>
+                <option value="18 - جيجل">18 - جيجل</option>
+                <option value="19 - سطيف">19 - سطيف</option>
+                <option value="20 - سعيدة">20 - سعيدة</option>
+                <option value="21 - سكيكدة">21 - سكيكدة</option>
+                <option value="22 - سيدي بلعباس">22 - سيدي بلعباس</option>
+                <option value="23 - عنابة">23 - عنابة</option>
+                <option value="24 - قالمة">24 - قالمة</option>
+                <option value="25 - قسنطينة">25 - قسنطينة</option>
+                <option value="26 - المدية">26 - المدية</option>
+                <option value="27 - مستغانم">27 - مستغانم</option>
+                <option value="28 - المسيلة">28 - المسيلة</option>
+                <option value="29 - معسكر">29 - معسكر</option>
+                <option value="30 - ورقلة">30 - ورقلة</option>
+                <option value="31 - وهران">31 - وهران</option>
+                <option value="32 - البيض">32 - البيض</option>
+                <option value="33 - إليزي">33 - إليزي</option>
+                <option value="34 - برج بوعريريج">34 - برج بوعريريج</option>
+                <option value="35 - بومرداس">35 - بومرداس</option>
+                <option value="36 - الطارف">36 - الطارف</option>
+                <option value="37 - تندوف">37 - تندوف</option>
+                <option value="38 - تيسمسيلت">38 - تيسمسيلت</option>
+                <option value="39 - الوادي">39 - الوادي</option>
+                <option value="40 - خنشلة">40 - خنشلة</option>
+                <option value="41 - سوق أهراس">41 - سوق أهراس</option>
+                <option value="42 - تيبازة">42 - تيبازة</option>
+                <option value="43 - ميلة">43 - ميلة</option>
+                <option value="44 - عين الدفلى">44 - عين الدفلى</option>
+                <option value="45 - النعامة">45 - النعامة</option>
+                <option value="46 - عين تيموشنت">46 - عين تيموشنت</option>
+                <option value="47 - غرداية">47 - غرداية</option>
+                <option value="48 - غليزان">48 - غليزان</option>
+                <option value="49 - تيميمون">49 - تيميمون</option>
+                <option value="50 - برج باجي مختار">50 - برج باجي مختار</option>
+                <option value="51 - أولاد جلال">51 - أولاد جلال</option>
+                <option value="52 - بني عباس">52 - بني عباس</option>
+                <option value="53 - عين صالح">53 - عين صالح</option>
+                <option value="54 - عين قزام">54 - عين قزام</option>
+                <option value="55 - توقرت">55 - توقرت</option>
+                <option value="56 - جانت">56 - جانت</option>
+                <option value="57 - المغير">57 - المغير</option>
+                <option value="58 - المنيعة">58 - المنيعة</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- المدينة -->
+          <div class="field-group">
+            <label for="city">المدينة <span>*</span></label>
+            <input
+              type="text"
+              id="city"
+              name="city"
+              placeholder="أدخل إسم المدينة"
+              required
+            />
+          </div>
+
+          <!-- Submit button -->
+          <button type="submit" class="btn-submit" id="submit-btn">
+            إرسال الطلب 🚀
+          </button>
+
+          <!-- Error message (shown on validation fail or network error) -->
+          <div id="error-msg">⚠️ يرجى ملء جميع الحقول المطلوبة بشكل صحيح.</div>
+
+        </form><!-- /lead-form -->
+
+        <!-- Success message (hidden until form submitted) -->
+        <div id="success-msg">
+          <span class="success-icon">✅</span>
+          <p>تم إرسال طلبك بنجاح،<br />سنتصل بك قريباً.</p>
+        </div>
+
+      </div><!-- /form-card -->
+    </div><!-- /container -->
+  </section>
+
+  <!-- =========================================================
+       5. IMAGE PLACEHOLDER
+       Replace src="offer.jpg" with your actual image file name
+  ========================================================= -->
+  <section id="image-section">
+    <div class="container">
+      <!--
+        *** TO ADD YOUR IMAGE ***
+        1. Upload your image (e.g. offer.jpg) alongside index.html
+        2. Remove the .img-placeholder div below
+        3. Uncomment the <img> tag below
+      -->
+
+      <!-- <img id="offer-image" src="offer.jpg" alt="عرض القرض" /> -->
+
+      <!-- Placeholder visible until you add the real image -->
+      <div class="img-placeholder">
+        <span>🖼️</span>
+        <p>ضع صورتك هنا<br /><small>استبدل هذا القسم بـ &lt;img src="offer.jpg"&gt;</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2025</p>
+    <p>للتواصل: <a href="tel:0542268666" style="color:#90caf9;">0542268666</a></p>
+  </footer>
+
+</div><!-- /page-wrap -->
+
+
+<!-- ============================================================
+     JAVASCRIPT – Form handling, validation, webhook & FB Pixel
+============================================================ -->
+<script>
+  /* =========================================================
+     CONFIG
+  ========================================================= */
+  const WEBHOOK_URL = 'https://n8n.srv1260897.hstgr.cloud/webhook-test/facilite';
+
+  /* =========================================================
+     ELEMENTS
+  ========================================================= */
+  const form       = document.getElementById('lead-form');
+  const submitBtn  = document.getElementById('submit-btn');
+  const successMsg = document.getElementById('success-msg');
+  const errorMsg   = document.getElementById('error-msg');
+
+  /* =========================================================
+     HELPER – hide error when user starts typing again
+  ========================================================= */
+  form.addEventListener('input', () => {
+    errorMsg.style.display = 'none';
+  });
+
+  /* =========================================================
+     FORM SUBMIT HANDLER
+  ========================================================= */
+  form.addEventListener('submit', async function (e) {
+    // Prevent default browser reload
+    e.preventDefault();
+
+    // --- Read field values ---
+    const name   = document.getElementById('name').value.trim();
+    const phone  = document.getElementById('phone').value.trim();
+    const wilaya = document.getElementById('wilaya').value;
+    const city   = document.getElementById('city').value.trim();
+
+    // --- Client-side validation ---
+    if (!name || !phone || !wilaya || !city) {
+      errorMsg.textContent = '⚠️ يرجى ملء جميع الحقول المطلوبة.';
+      errorMsg.style.display = 'block';
+      return;
+    }
+
+    // Basic phone format check (Algerian numbers)
+    if (!/^0[5-7]\d{8}$/.test(phone)) {
+      errorMsg.textContent = '⚠️ رقم الهاتف غير صحيح. مثال: 05XXXXXXXX';
+      errorMsg.style.display = 'block';
+      return;
+    }
+
+    // --- Disable button & show loading state ---
+    submitBtn.disabled    = true;
+    submitBtn.textContent = '⏳ جاري الإرسال...';
+    errorMsg.style.display = 'none';
+
+    // --- Build payload ---
+    const payload = { name, phone, wilaya, city };
+
+    try {
+      // --- Send to webhook ---
+      const response = await fetch(WEBHOOK_URL, {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body:    JSON.stringify(payload),
+      });
+
+      if (!response.ok) {
+        // Non-2xx response – still treat as submitted (webhook may return 200 or 202)
+        console.warn('Webhook returned status:', response.status);
+      }
+
+      // --- Fire Facebook Pixel Purchase event ---
+      if (typeof fbq === 'function') {
+        fbq('track', 'Purchase');
+      }
+
+      // --- Show success, hide form ---
+      form.style.display        = 'none';
+      successMsg.style.display  = 'block';
+
+      // Smooth scroll to success message
+      successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+    } catch (err) {
+      // Network error
+      console.error('Webhook error:', err);
+      errorMsg.textContent   = '❌ حدث خطأ في الإرسال. تحقق من اتصالك بالإنترنت وأعد المحاولة.';
+      errorMsg.style.display = 'block';
+
+      // Re-enable button
+      submitBtn.disabled    = false;
+      submitBtn.textContent = 'إرسال الطلب 🚀';
+    }
+  });
+</script>
+
+</body>
+</html>
